@@ -84,7 +84,7 @@
       <ol>
         <li>Ouvrez Speed et autorisez l’accès à votre position. Choisissez la position exacte : sans elle, la vitesse ne peut pas être mesurée.</li>
         <li>Placez le téléphone là où il voit le ciel, par exemple sur un support au pare-brise ou près d’une fenêtre.</li>
-        <li>Attendez un instant la première mesure. D’ici là, la vitesse affiche deux tirets.</li>
+        <li>Attendez un instant la première mesure. D’ici là, Finding GPS s’affiche.</li>
       </ol>
       <p>Le trajet démarre tout seul quand vous bougez, et s’enregistre tant que Speed est ouvert. L’écran reste allumé pendant ce temps.</p>
       <p class="note">Réglez tout avant de partir. N’utilisez pas le téléphone en conduisant.</p>
@@ -123,12 +123,13 @@
     </section>
     <section id="trips">
       <h2>Trajets enregistrés</h2>
-      <p>Speed enregistre chaque trajet dès que vous avez bougé. Il enregistre en continu : fermer l’app ne fait rien perdre.</p>
+      <p>Speed enregistre chaque trajet dès que vous avez bougé, sauf si vous désactivez l’enregistrement. Il enregistre en continu : fermer l’app ne fait rien perdre.</p>
       <ul>
         <li><strong>Terminer un trajet :</strong> touchez End trip sur le tableau de bord. Fermer l’app le termine aussi.</li>
         <li><strong>Lui donner un nom :</strong> touchez Name it dans le message qui s’affiche. Vous pouvez aussi toucher le titre d’un trajet plus tard, pour ajouter ou changer son nom.</li>
         <li><strong>Le revoir :</strong> touchez Trips, puis le trajet. Glissez le long du graphique pour voir la vitesse, l’altitude et l’heure à chaque endroit.</li>
         <li><strong>Le supprimer :</strong> ouvrez le trajet et touchez Delete trip. Pour en supprimer plusieurs, touchez d’abord Select. Un trajet supprimé ne peut pas être récupéré.</li>
+        <li><strong>Ne plus enregistrer :</strong> ouvrez Settings et mettez Save trips sur Off. Le tableau de bord et votre parcours sur la carte fonctionnent toujours, mais les nouveaux trajets ne sont pas enregistrés. Les trajets déjà enregistrés restent. Changer ce réglage termine le trajet en cours.</li>
       </ul>
       <p>Les trajets ne sont pas inclus dans les sauvegardes du téléphone, car ils montrent où vous êtes allé. Supprimer l’app les supprime aussi.</p>
     </section>
@@ -140,8 +141,12 @@
     </section>
     <section id="problems">
       <h2>En cas de problème</h2>
-      <h3>La vitesse affiche deux tirets</h3>
-      <p>Le téléphone n’a pas encore de bonne mesure. C’est normal à l’intérieur et dans les tunnels. Placez-vous à ciel ouvert et patientez une minute.</p>
+      <h3>Weak GPS ou Finding GPS s’affiche</h3>
+      <ul>
+        <li><strong>Weak GPS :</strong> des mesures arrivent, mais elles sont imprécises. Si vous bougez, votre vitesse reste affichée, avec un écart parfois plus grand que d’habitude. Sinon, vous voyez deux tirets, car le téléphone ne peut pas être sûr que vous êtes à l’arrêt.</li>
+        <li><strong>Finding GPS :</strong> aucune mesure n’arrive, il n’y a donc pas de vitesse à afficher.</li>
+      </ul>
+      <p>Les deux sont normaux à l’intérieur et dans les tunnels. Placez-vous à ciel ouvert et patientez une minute.</p>
       <h3>L’app demande d’activer la position exacte (Precise Location)</h3>
       <p>Ouvrez les réglages du téléphone, trouvez Speed, puis Position, et activez la position exacte.</p>
       <h3>Le nombre de satellites est 0 / 0</h3>
