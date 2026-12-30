@@ -92,13 +92,33 @@ h1, h2, h3 { font-weight: 700; margin: 0; text-wrap: balance; }
 .hero-map .lead { margin: 0; }
 
 /* Journeys: each led by its speed, set as the app sets it */
-.journey { padding-top: var(--gap); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px clamp(28px, 5vw, 80px); align-items: center; }
-.number { margin: 0; font: clamp(6rem, 17vw, 14.5rem)/0.8 'Figures', sans-serif; white-space: nowrap; }
+.journey { padding-top: var(--gap); display: grid; gap: 20px clamp(20px, 2.6vw, 36px); align-items: end; }
+.number { margin: 0; font: clamp(6rem, 14vw, 13.5rem)/0.8 'Figures', sans-serif; white-space: nowrap; }
 .number small { font: 700 0.17em/1 'Saira', sans-serif; margin-left: 0.35em; color: var(--live); }
 .shots { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) clamp(200px, 23%, 300px); gap: clamp(16px, 2.6vw, 36px); align-items: center; margin-top: clamp(16px, 3vw, 36px); }
 .flip .shots { grid-template-columns: clamp(200px, 23%, 300px) minmax(0, 1fr); }
 .flip .shots .tall { order: -1; }
 .which { margin-block: clamp(20px, 3vw, 36px) 0; color: var(--muted); }
+
+/* The upright phone is as tall as the speed, the words and the sideways phone together. */
+@media (min-width: 50.01em) {
+  .journey { --tall: 24%; align-items: start; grid-template-columns: auto minmax(0, 1fr) var(--tall); grid-template-rows: auto 1fr; row-gap: clamp(20px, 2.4vw, 32px); }
+  .journey.flip { grid-template-columns: var(--tall) auto minmax(0, 1fr); }
+  .journey .shots { display: contents; }
+  .journey .phone { grid-area: 2 / 1 / auto / span 2; align-self: end; }
+  .journey .tall { grid-area: 1 / 3 / span 2; align-self: start; }
+  .flip.journey .number { grid-column: 2; }
+  .flip.journey .journey-copy { grid-column: 3; }
+  .flip.journey .phone { grid-column: 2 / span 2; }
+  .flip.journey .tall { grid-column: 1; }
+  .journey .display { font-size: clamp(1.625rem, 2.9vw, 2.625rem); }
+  .journey .lead { margin-top: 12px; font-size: clamp(1rem, 1.4vw, 1.1875rem); }
+}
+
+@media (min-width: 50.01em) and (max-width: 60em) {
+  .journey { --tall: 26.5%; }
+  .number { font-size: 6.75rem; }
+}
 
 @media (max-width: 50em) {
   .hero-top, .hero-map, .journey { grid-template-columns: minmax(0, 1fr); }
