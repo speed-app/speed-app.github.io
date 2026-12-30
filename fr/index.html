@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speed : un tableau de bord GPS pour iPhone et Android</title>
+<meta name="description" content="Un tableau de bord GPS pour tout ce qui bouge : vitesse, force G, altitude, direction et votre trajet sur une carte, coloré selon la vitesse. Sans compte, sans publicité, sans suivi.">
+<meta name="theme-color" content="#08090b">
+<meta property="og:title" content="Speed : un tableau de bord GPS pour iPhone et Android">
+<meta property="og:description" content="Un tableau de bord GPS pour tout ce qui bouge : vitesse, force G, altitude, direction et votre trajet sur une carte, coloré selon la vitesse. Sans compte, sans publicité, sans suivi.">
+<meta property="og:image" content="https://speed-app.github.io/img/share.jpg">
+<meta property="og:url" content="https://speed-app.github.io/fr/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preload" href="../fonts/saira-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/saira-numbers.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script src="../site.js"></script>
+<!-- alternates -->
+<link rel="canonical" href="https://speed-app.github.io/fr/">
+<link rel="alternate" hreflang="en" href="https://speed-app.github.io/">
+<link rel="alternate" hreflang="fr" href="https://speed-app.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://speed-app.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://speed-app.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://speed-app.github.io/pt/">
+<link rel="alternate" hreflang="it" href="https://speed-app.github.io/it/">
+<link rel="alternate" hreflang="ru" href="https://speed-app.github.io/ru/">
+<link rel="alternate" hreflang="x-default" href="https://speed-app.github.io/">
+<!-- /alternates -->
+</head>
+<body>
+<a class="skip" href="#content">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand notranslate" translate="no" href="./" aria-label="Accueil de Speed">Speed</a>
+    <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#journeys">Trajets</a>
+      <a href="#dashboard">Tableau de bord</a>
+      <a href="#map">Carte</a>
+      <a href="support.html">Manuel</a>
+      <a href="privacy.html">Confidentialité</a>
+    </nav>
+    <!-- languages -->
+    <details class="languages notranslate" translate="no">
+      <summary aria-label="Langue: Français"><img src="../img/flags/fr.svg" width="24" height="16" alt="">Français</summary>
+      <ul>
+        <li><a href="../" lang="en" hreflang="en"><img src="../img/flags/en.svg" width="24" height="16" alt="">English</a></li>
+        <li><a href="../fr/" lang="fr" hreflang="fr" aria-current="true"><img src="../img/flags/fr.svg" width="24" height="16" alt="">Français</a></li>
+        <li><a href="../de/" lang="de" hreflang="de"><img src="../img/flags/de.svg" width="24" height="16" alt="">Deutsch</a></li>
+        <li><a href="../es/" lang="es" hreflang="es"><img src="../img/flags/es.svg" width="24" height="16" alt="">Español</a></li>
+        <li><a href="../pt/" lang="pt" hreflang="pt"><img src="../img/flags/pt.svg" width="24" height="16" alt="">Português</a></li>
+        <li><a href="../it/" lang="it" hreflang="it"><img src="../img/flags/it.svg" width="24" height="16" alt="">Italiano</a></li>
+        <li><a href="../ru/" lang="ru" hreflang="ru"><img src="../img/flags/ru.svg" width="24" height="16" alt="">Русский</a></li>
+      </ul>
+    </details>
+    <!-- /languages -->
+  </div>
+</header>
+<main id="content">
+  <section class="hero wrap">
+    <div class="hero-top">
+      <h1 class="wordmark notranslate" translate="no">Speed</h1>
+      <div class="hero-copy">
+        <p class="tagline">Tous les chiffres de votre trajet</p>
+        <p>Un tableau de bord GPS pour la voiture, la moto, le vélo, le bateau, le train et l’avion. Un grand chiffre à lire d’un coup d’œil, et tous les détails autour.</p>
+        <p class="soon">Bientôt sur iPhone et Android · app en anglais</p>
+      </div>
+    </div>
+    <div class="phone"><img src="../img/train-dash-2000.webp" srcset="../img/train-dash-760.webp 760w, ../img/train-dash-1200.webp 1200w, ../img/train-dash-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" fetchpriority="high" alt="Le tableau de bord de Speed à l’horizontale, à 138 mph, avec la force G, l’altitude, un graphique de vitesse et une boussole"></div>
+  </section>
+
+  <section class="journeys" id="journeys">
+    <article class="journey wrap">
+      <p class="number notranslate" translate="no">138<small>mph</small></p>
+      <div class="journey-copy">
+        <h2 class="display">Dans le train</h2>
+        <p class="lead">Voyez à quelle vitesse vous roulez vraiment. La carte dessine votre trajet en couleurs : jaune là où vous filiez, menthe et bleu là où le train ralentissait pour une gare.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="../img/train-map-2000.webp" srcset="../img/train-map-760.webp 760w, ../img/train-map-1200.webp 1200w, ../img/train-map-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="La carte à l’horizontale, avec un trajet en train coloré selon la vitesse"></div>
+        <div class="phone tall"><img src="../img/train-dash-tall-1080.webp" srcset="../img/train-dash-tall-640.webp 640w, ../img/train-dash-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Le tableau de bord à la verticale dans le train, à 138 mph"></div>
+      </div>
+    </article>
+
+    <article class="journey flip wrap">
+      <p class="number notranslate" translate="no">44<small>mph</small></p>
+      <div class="journey-copy">
+        <h2 class="display">En montagne</h2>
+        <p class="lead">Les courbes de niveau montrent le relief, et chaque épingle se voit dans les couleurs. Le tableau de bord garde la montée, les virages et chaque G encaissé.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="../img/pass-map-2000.webp" srcset="../img/pass-map-760.webp 760w, ../img/pass-map-1200.webp 1200w, ../img/pass-map-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="La carte en courbes de niveau à l’horizontale, avec un trajet dans des lacets de montagne"></div>
+        <div class="phone tall"><img src="../img/pass-map-tall-1080.webp" srcset="../img/pass-map-tall-640.webp 640w, ../img/pass-map-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="La carte en courbes de niveau à la verticale, sur une route de montagne"></div>
+      </div>
+    </article>
+
+    <article class="journey wrap">
+      <p class="number notranslate" translate="no">31<small>kn</small></p>
+      <div class="journey-copy">
+        <h2 class="display">Sur l’eau</h2>
+        <p class="lead">Les nœuds sont à un geste, et les distances passent en milles nautiques. Le compteur fonctionne sans réseau, alors peu importe jusqu’où vous allez.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="../img/boat-dash-2000.webp" srcset="../img/boat-dash-760.webp 760w, ../img/boat-dash-1200.webp 1200w, ../img/boat-dash-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Le tableau de bord à l’horizontale sur un bateau, en nœuds"></div>
+        <div class="phone tall"><img src="../img/boat-dash-tall-1080.webp" srcset="../img/boat-dash-tall-640.webp 640w, ../img/boat-dash-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Le tableau de bord à la verticale sur un bateau, à 31 nœuds"></div>
+      </div>
+    </article>
+
+    <article class="journey flip wrap">
+      <p class="number notranslate" translate="no">300<small>mph</small></p>
+      <div class="journey-copy">
+        <h2 class="display">Dans les airs</h2>
+        <p class="lead">Le cadran s’agrandit avec votre vitesse, du vélo au jet. L’altitude montre votre montée, votre point le plus haut et les dix dernières minutes.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="../img/plane-dash-2000.webp" srcset="../img/plane-dash-760.webp 760w, ../img/plane-dash-1200.webp 1200w, ../img/plane-dash-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Le tableau de bord à l’horizontale dans un avion privé"></div>
+        <div class="phone tall"><img src="../img/plane-dash-tall-1080.webp" srcset="../img/plane-dash-tall-640.webp 640w, ../img/plane-dash-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Le tableau de bord à la verticale dans un avion privé, à 300 mph"></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="band wrap" id="dashboard">
+    <h2 class="display">Anatomie du tableau de bord</h2>
+    <p class="lead">Tout ce qu’affiche l’écran principal, et ce que cela vous dit. Tournez le téléphone et tout se réorganise.</p>
+    <ul class="colours">
+      <li class="live">Menthe : en direct</li>
+      <li class="peak">Jaune : un record</li>
+      <li class="slow">Rouge : ralentissement ou descente</li>
+    </ul>
+    <div class="anatomy">
+      <picture>
+        <source media="(max-width: 50em)" srcset="../img/pass-dash-tall-640.webp 640w, ../img/pass-dash-tall-1080.webp 1080w" sizes="86vw" width="1080" height="2400">
+        <img src="../img/pass-dash-2000.webp" srcset="../img/pass-dash-760.webp 760w, ../img/pass-dash-1200.webp 1200w, ../img/pass-dash-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" loading="lazy" alt="Le tableau de bord, avec chaque élément numéroté">
+      </picture>
+      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:61.04%;--y:31.02%;--tx:42.13%;--ty:25.42%">3</b><b style="--x:71.75%;--y:35.65%;--tx:90%;--ty:25%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:37.29%;--y:8.98%;--tx:33%;--ty:9%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:74.38%;--y:9.63%;--tx:92.59%;--ty:6.88%">13</b></div>
+    </div>
+    <ol class="legend">
+      <li><strong>Vitesse actuelle</strong> <span>Le grand chiffre est toujours une vraie mesure GPS. Si le téléphone ne connaît pas votre vitesse, il affiche deux tirets, pas une estimation.</span></li>
+      <li><strong>La marge d’erreur</strong> <span>L’écart possible sur la vitesse, dans la même unité.</span></li>
+      <li><strong>L’aiguille</strong> <span>Elle glisse d’une mesure à l’autre. La bande pâle derrière elle montre l’erreur possible.</span></li>
+      <li><strong>La tendance</strong> <span>Une ligne va de l’aiguille à la vitesse que vous atteindrez dans trois secondes si vous continuez ainsi. Menthe : vous accélérez. Rouge : vous ralentissez.</span></li>
+      <li><strong>Moyenne</strong> <span>Votre moyenne en mouvement : les arrêts ne la font pas baisser. Le repère blanc l’indique sur le cadran.</span></li>
+      <li><strong>Vitesse maximale</strong> <span>Votre vitesse la plus élevée du trajet, avec un repère jaune sur le cadran.</span></li>
+      <li><strong>GPS</strong> <span>Barres de signal et précision de votre position. Android compte aussi les satellites : utilisés, puis captés. L’iPhone indique la fréquence des mesures.</span></li>
+      <li><strong>Force G</strong> <span>Le point montre la force que vous ressentez. Les points dessinent peu à peu le trajet, et les barres jaunes marquent vos plus fortes accélérations, vos plus forts freinages et vos virages les plus serrés.</span></li>
+      <li><strong>Altitude</strong> <span>Hauteur au-dessus du niveau de la mer, montée ou descente, profil des dix dernières minutes, et points le plus bas et le plus haut.</span></li>
+      <li><strong>Les 60 dernières secondes</strong> <span>Votre vitesse sur la dernière minute. La ligne en pointillés est votre moyenne.</span></li>
+      <li><strong>Direction</strong> <span>Le sens de votre déplacement, en degrés, avec une boussole qui défile derrière.</span></li>
+      <li><strong>Le trajet</strong> <span>Distance, temps en mouvement et temps à l’arrêt.</span></li>
+      <li><strong>Unités</strong> <span>mph, km/h ou nœuds d’un seul geste. La distance et l’altitude suivent.</span></li>
+    </ol>
+  </section>
+
+  <section class="band wrap" id="map">
+    <h2 class="display">Anatomie de la carte</h2>
+    <p class="lead">Où vous êtes passé, et à quelle vitesse.</p>
+    <div class="anatomy">
+      <picture>
+        <source media="(max-width: 50em)" srcset="../img/train-map-tall-640.webp 640w, ../img/train-map-tall-1080.webp 1080w" sizes="86vw" width="1080" height="2400">
+        <img src="../img/train-map-2000.webp" srcset="../img/train-map-760.webp 760w, ../img/train-map-1200.webp 1200w, ../img/train-map-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" loading="lazy" alt="La carte, avec chaque élément numéroté">
+      </picture>
+      <div class="pins" aria-hidden="true"><b style="--x:27.08%;--y:30.09%;--tx:18.52%;--ty:6.67%">1</b><b style="--x:17.92%;--y:50.00%;--tx:73.15%;--ty:8.54%">2</b><b style="--x:4.58%;--y:62.96%;--tx:22.69%;--ty:82.83%">3</b><b style="--x:4.58%;--y:87.78%;--tx:70.37%;--ty:80.04%">4</b><b style="--x:71%;--y:74%;--tx:66%;--ty:57.5%">5</b><b style="--x:76.5%;--y:58.5%;--tx:72%;--ty:50.2%">6</b><b style="--x:61%;--y:45%;--tx:43%;--ty:43.5%">7</b><b style="--x:47.92%;--y:10.19%;--tx:38.43%;--ty:20.67%">8</b><b style="--x:86.04%;--y:64.81%;--tx:78.70%;--ty:62.50%">9</b><b style="--x:96.25%;--y:87.50%;--tx:62.96%;--ty:70.42%">10</b></div>
+    </div>
+    <ol class="legend">
+      <li><strong>Vitesse actuelle</strong> <span>La même mesure que sur le tableau de bord, avec sa marge d’erreur.</span></li>
+      <li><strong>Direction</strong> <span>Le sens de votre déplacement, en degrés et en point cardinal.</span></li>
+      <li><strong>Le trajet</strong> <span>Distance, temps en mouvement, moyenne et vitesse maximale.</span></li>
+      <li><strong>L’échelle des couleurs</strong> <span>Bleu : lent. Menthe : à mi-chemin. Jaune : le plus rapide. L’échelle grandit avec votre vitesse maximale.</span></li>
+      <li><strong>Votre trajet</strong> <span>Coloré selon votre vitesse à chaque endroit. Un anneau blanc marque le départ.</span></li>
+      <li><strong>Vitesse maximale</strong> <span>Un drapeau jaune là où vous étiez le plus rapide.</span></li>
+      <li><strong>Vous</strong> <span>La flèche indique votre direction.</span></li>
+      <li><strong>Style de carte</strong> <span>Standard ou courbes de niveau. L’iPhone propose aussi les images satellite.</span></li>
+      <li><strong>Zoom</strong> <span>Utilisez les boutons ou pincez la carte.</span></li>
+      <li><strong>Trajet entier</strong> <span>Affiche tout le trajet à l’écran. Touchez à nouveau pour que la carte vous suive.</span></li>
+    </ol>
+  </section>
+
+  <section class="band wrap split" id="private">
+    <h2 class="display">Vos trajets restent sur votre téléphone</h2>
+    <div>
+      <p class="lead">Pas de compte, pas de publicité, pas de suivi. Le tableau de bord n’a jamais besoin de connexion. Seule la carte utilise des données, et seulement quand elle est ouverte.</p>
+      <p class="lead"><a href="privacy.html">Lire la politique de confidentialité</a></p>
+    </div>
+  </section>
+
+  <section class="band wrap split" id="help">
+    <h2 class="display">Besoin d’aide ?</h2>
+    <div>
+      <p class="lead">Le <a href="support.html">manuel</a> décrit chaque écran. Si vous êtes bloqué ou si vous avez une idée, <a href="mailto:vistas.promo-7e@icloud.com">envoyez un e-mail</a>.</p>
+      <p class="lead">Réglez Speed avant de partir, et gardez les yeux sur la route.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 David Haygarth</span>
+    <nav aria-label="Pied de page">
+      <a href="support.html">Manuel</a>
+      <a href="privacy.html">Confidentialité</a>
+      <a href="mailto:vistas.promo-7e@icloud.com">Contact</a>
+    </nav>
+    <p>Les écrans de ce site montrent des trajets d’exemple. Cartes : OpenFreeMap © OpenMapTiles, données d’OpenStreetMap. Courbes de niveau : © contributeurs OpenStreetMap, SRTM, style de carte © OpenTopoMap (CC-BY-SA).</p>
+  </div>
+</footer>
+</body>
+</html>

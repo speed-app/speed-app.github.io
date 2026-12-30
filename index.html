@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speed: a GPS speed dashboard for iPhone and Android</title>
+<meta name="description" content="A GPS dashboard for anything that moves: speed, G-force, altitude, direction and your route on a map, coloured by speed. No account, no ads, no tracking.">
+<meta name="theme-color" content="#08090b">
+<meta property="og:title" content="Speed: a GPS speed dashboard for iPhone and Android">
+<meta property="og:description" content="A GPS dashboard for anything that moves: speed, G-force, altitude, direction and your route on a map, coloured by speed. No account, no ads, no tracking.">
+<meta property="og:image" content="https://speed-app.github.io/img/share.jpg">
+<meta property="og:url" content="https://speed-app.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/saira-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/saira-numbers.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
+<!-- alternates -->
+<link rel="canonical" href="https://speed-app.github.io/">
+<link rel="alternate" hreflang="en" href="https://speed-app.github.io/">
+<link rel="alternate" hreflang="fr" href="https://speed-app.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://speed-app.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://speed-app.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://speed-app.github.io/pt/">
+<link rel="alternate" hreflang="it" href="https://speed-app.github.io/it/">
+<link rel="alternate" hreflang="ru" href="https://speed-app.github.io/ru/">
+<link rel="alternate" hreflang="x-default" href="https://speed-app.github.io/">
+<!-- /alternates -->
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand notranslate" translate="no" href="./" aria-label="Speed home">Speed</a>
+    <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#journeys">Journeys</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#map">Map</a>
+      <a href="support.html">Manual</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <!-- languages -->
+    <details class="languages notranslate" translate="no">
+      <summary aria-label="Language: English"><img src="img/flags/en.svg" width="24" height="16" alt="">English</summary>
+      <ul>
+        <li><a href="./" lang="en" hreflang="en" aria-current="true"><img src="img/flags/en.svg" width="24" height="16" alt="">English</a></li>
+        <li><a href="fr/" lang="fr" hreflang="fr"><img src="img/flags/fr.svg" width="24" height="16" alt="">Français</a></li>
+        <li><a href="de/" lang="de" hreflang="de"><img src="img/flags/de.svg" width="24" height="16" alt="">Deutsch</a></li>
+        <li><a href="es/" lang="es" hreflang="es"><img src="img/flags/es.svg" width="24" height="16" alt="">Español</a></li>
+        <li><a href="pt/" lang="pt" hreflang="pt"><img src="img/flags/pt.svg" width="24" height="16" alt="">Português</a></li>
+        <li><a href="it/" lang="it" hreflang="it"><img src="img/flags/it.svg" width="24" height="16" alt="">Italiano</a></li>
+        <li><a href="ru/" lang="ru" hreflang="ru"><img src="img/flags/ru.svg" width="24" height="16" alt="">Русский</a></li>
+      </ul>
+    </details>
+    <!-- /languages -->
+  </div>
+</header>
+<main id="content">
+  <section class="hero wrap">
+    <div class="hero-top">
+      <h1 class="wordmark notranslate" translate="no">Speed</h1>
+      <div class="hero-copy">
+        <p class="tagline">Every number your journey makes</p>
+        <p>A GPS dashboard for cars, motorbikes, bikes, boats, trains and planes. One big number to read at a glance, with all the detail around it.</p>
+        <p class="soon">Coming to iPhone and Android</p>
+      </div>
+    </div>
+    <div class="phone"><img src="img/train-dash-2000.webp" srcset="img/train-dash-760.webp 760w, img/train-dash-1200.webp 1200w, img/train-dash-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" fetchpriority="high" alt="The Speed dashboard sideways, reading 138 mph, with G-force, altitude, a speed graph and a compass"></div>
+  </section>
+
+  <section class="journeys" id="journeys">
+    <article class="journey wrap">
+      <p class="number notranslate" translate="no">138<small>mph</small></p>
+      <div class="journey-copy">
+        <h2 class="display">On the train</h2>
+        <p class="lead">See how fast you’re really going. The map draws your route in colour: yellow where you flew, mint and blue where you slowed for a station.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="img/train-map-2000.webp" srcset="img/train-map-760.webp 760w, img/train-map-1200.webp 1200w, img/train-map-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="The map sideways, with a train journey coloured by speed"></div>
+        <div class="phone tall"><img src="img/train-dash-tall-1080.webp" srcset="img/train-dash-tall-640.webp 640w, img/train-dash-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="The dashboard upright on the train, reading 138 mph"></div>
+      </div>
+    </article>
+
+    <article class="journey flip wrap">
+      <p class="number notranslate" translate="no">44<small>mph</small></p>
+      <div class="journey-copy">
+        <h2 class="display">In the mountains</h2>
+        <p class="lead">Contour lines show the shape of the mountain, and every hairpin shows up in the colours. The dashboard keeps the climb, the corners and every G you pulled.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="img/pass-map-2000.webp" srcset="img/pass-map-760.webp 760w, img/pass-map-1200.webp 1200w, img/pass-map-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="The contour map sideways, with a route through mountain hairpins"></div>
+        <div class="phone tall"><img src="img/pass-map-tall-1080.webp" srcset="img/pass-map-tall-640.webp 640w, img/pass-map-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="The contour map upright, following a mountain road"></div>
+      </div>
+    </article>
+
+    <article class="journey wrap">
+      <p class="number notranslate" translate="no">31<small>kn</small></p>
+      <div class="journey-copy">
+        <h2 class="display">Out on the water</h2>
+        <p class="lead">Knots are one tap away, and distances switch to nautical miles. The speedometer works without a phone signal, so it doesn’t mind how far out you go.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="img/boat-dash-2000.webp" srcset="img/boat-dash-760.webp 760w, img/boat-dash-1200.webp 1200w, img/boat-dash-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="The dashboard sideways on a boat, in knots"></div>
+        <div class="phone tall"><img src="img/boat-dash-tall-1080.webp" srcset="img/boat-dash-tall-640.webp 640w, img/boat-dash-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="The dashboard upright on a boat, reading 31 knots"></div>
+      </div>
+    </article>
+
+    <article class="journey flip wrap">
+      <p class="number notranslate" translate="no">300<small>mph</small></p>
+      <div class="journey-copy">
+        <h2 class="display">Up in the air</h2>
+        <p class="lead">The dial grows with your speed, from a bicycle to a jet. Altitude shows your climb, your highest point and the last ten minutes.</p>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="img/plane-dash-2000.webp" srcset="img/plane-dash-760.webp 760w, img/plane-dash-1200.webp 1200w, img/plane-dash-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="The dashboard sideways in a private plane"></div>
+        <div class="phone tall"><img src="img/plane-dash-tall-1080.webp" srcset="img/plane-dash-tall-640.webp 640w, img/plane-dash-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="The dashboard upright in a private plane, reading 300 mph"></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="band wrap" id="dashboard">
+    <h2 class="display">Anatomy of the dashboard</h2>
+    <p class="lead">Everything on the main screen, and what it tells you. Turn the phone and it all rearranges to fit.</p>
+    <ul class="colours">
+      <li class="live">Mint is live</li>
+      <li class="peak">Yellow is a record</li>
+      <li class="slow">Red is slowing or descending</li>
+    </ul>
+    <div class="anatomy">
+      <picture>
+        <source media="(max-width: 50em)" srcset="img/pass-dash-tall-640.webp 640w, img/pass-dash-tall-1080.webp 1080w" sizes="86vw" width="1080" height="2400">
+        <img src="img/pass-dash-2000.webp" srcset="img/pass-dash-760.webp 760w, img/pass-dash-1200.webp 1200w, img/pass-dash-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" loading="lazy" alt="The dashboard, with each part numbered">
+      </picture>
+      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:61.04%;--y:31.02%;--tx:42.13%;--ty:25.42%">3</b><b style="--x:71.75%;--y:35.65%;--tx:90%;--ty:25%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:37.29%;--y:8.98%;--tx:33%;--ty:9%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:74.38%;--y:9.63%;--tx:92.59%;--ty:6.88%">13</b></div>
+    </div>
+    <ol class="legend">
+      <li><strong>Speed now</strong> <span>The big number is always a real GPS reading. If the phone doesn’t know your speed, it shows two dashes, not a guess.</span></li>
+      <li><strong>How sure it is</strong> <span>How far out the speed could be, in the same unit.</span></li>
+      <li><strong>The needle</strong> <span>Glides between readings. The pale band behind it shows the possible error.</span></li>
+      <li><strong>Where you’re heading</strong> <span>A line from the needle to the speed you’ll reach in three seconds if you carry on like this. Mint is speeding up, red is slowing down.</span></li>
+      <li><strong>Average</strong> <span>Your average while moving, so stops don’t drag it down. The white marker shows it on the dial.</span></li>
+      <li><strong>Top speed</strong> <span>The fastest you’ve been this trip, with a yellow marker on the dial.</span></li>
+      <li><strong>GPS</strong> <span>Signal bars and how close your position is. Android also counts satellites: in use, then in range. iPhone shows how often readings arrive.</span></li>
+      <li><strong>G-force</strong> <span>The dot shows the pull you feel now. Dots build up into a picture of the trip, and yellow bars mark the hardest you’ve accelerated, braked and turned.</span></li>
+      <li><strong>Altitude</strong> <span>Height above sea level, whether you’re climbing or descending, a profile of the last ten minutes, and the lowest and highest points.</span></li>
+      <li><strong>The last 60 seconds</strong> <span>Your speed over the past minute. The dashed line is your average.</span></li>
+      <li><strong>Direction</strong> <span>The way you’re travelling, in degrees, with a compass strip sliding behind it.</span></li>
+      <li><strong>The trip</strong> <span>Distance, time moving and time stopped.</span></li>
+      <li><strong>Units</strong> <span>mph, km/h or knots with one tap. Distance and height change to match.</span></li>
+    </ol>
+  </section>
+
+  <section class="band wrap" id="map">
+    <h2 class="display">Anatomy of the map</h2>
+    <p class="lead">Where you’ve been, and how fast you were going when you were there.</p>
+    <div class="anatomy">
+      <picture>
+        <source media="(max-width: 50em)" srcset="img/train-map-tall-640.webp 640w, img/train-map-tall-1080.webp 1080w" sizes="86vw" width="1080" height="2400">
+        <img src="img/train-map-2000.webp" srcset="img/train-map-760.webp 760w, img/train-map-1200.webp 1200w, img/train-map-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" loading="lazy" alt="The map, with each part numbered">
+      </picture>
+      <div class="pins" aria-hidden="true"><b style="--x:27.08%;--y:30.09%;--tx:18.52%;--ty:6.67%">1</b><b style="--x:17.92%;--y:50.00%;--tx:73.15%;--ty:8.54%">2</b><b style="--x:4.58%;--y:62.96%;--tx:22.69%;--ty:82.83%">3</b><b style="--x:4.58%;--y:87.78%;--tx:70.37%;--ty:80.04%">4</b><b style="--x:71%;--y:74%;--tx:66%;--ty:57.5%">5</b><b style="--x:76.5%;--y:58.5%;--tx:72%;--ty:50.2%">6</b><b style="--x:61%;--y:45%;--tx:43%;--ty:43.5%">7</b><b style="--x:47.92%;--y:10.19%;--tx:38.43%;--ty:20.67%">8</b><b style="--x:86.04%;--y:64.81%;--tx:78.70%;--ty:62.50%">9</b><b style="--x:96.25%;--y:87.50%;--tx:62.96%;--ty:70.42%">10</b></div>
+    </div>
+    <ol class="legend">
+      <li><strong>Speed now</strong> <span>The same reading as the dashboard, and how far out it could be.</span></li>
+      <li><strong>Direction</strong> <span>The way you’re travelling, in degrees and as a compass point.</span></li>
+      <li><strong>The trip</strong> <span>Distance, time moving, average and top speed.</span></li>
+      <li><strong>The colour key</strong> <span>Blue is slow, mint is halfway and yellow is fastest. The scale grows with your top speed.</span></li>
+      <li><strong>Your route</strong> <span>Coloured by how fast you were going at each point. A white ring marks where you started.</span></li>
+      <li><strong>Top speed</strong> <span>A yellow flag where you were fastest.</span></li>
+      <li><strong>You</strong> <span>The arrow points the way you’re going.</span></li>
+      <li><strong>Map style</strong> <span>Standard or contours. iPhone has satellite pictures too.</span></li>
+      <li><strong>Zoom</strong> <span>Use the buttons, or pinch the map.</span></li>
+      <li><strong>Whole trip</strong> <span>Fits the entire route on the screen. Tap again to go back to following you.</span></li>
+    </ol>
+  </section>
+
+  <section class="band wrap split" id="private">
+    <h2 class="display">Your journeys stay on your phone</h2>
+    <div>
+      <p class="lead">There’s no account, no ads and no tracking. The dashboard never needs a connection. Only the map uses data, and only while it’s open.</p>
+      <p class="lead"><a href="privacy.html">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section class="band wrap split" id="help">
+    <h2 class="display">Need a hand?</h2>
+    <div>
+      <p class="lead">The <a href="support.html">manual</a> covers every screen. If you’re stuck or have an idea, <a href="mailto:vistas.promo-7e@icloud.com">send an email</a>.</p>
+      <p class="lead">Set Speed up before you move off, and keep your eyes on the road.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 David Haygarth</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Manual</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:vistas.promo-7e@icloud.com">Contact</a>
+    </nav>
+    <p>The screens on this site show example journeys. Maps: OpenFreeMap © OpenMapTiles, data from OpenStreetMap. Contours: © OpenStreetMap contributors, SRTM, map style © OpenTopoMap (CC-BY-SA).</p>
+  </div>
+</footer>
+</body>
+</html>
