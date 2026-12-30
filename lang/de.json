@@ -80,7 +80,7 @@
  "The map sideways, with a train journey coloured by speed": "Die Karte im Querformat mit einer nach Tempo eingefärbten Zugfahrt",
  "The dashboard upright on the train, reading 138 mph": "Das Cockpit im Hochformat im Zug bei 138 mph",
  "The contour map sideways, with a route through mountain hairpins": "Die Höhenlinienkarte im Querformat mit einer Strecke durch Bergkehren",
- "The contour map upright, following a mountain road": "Die Höhenlinienkarte im Hochformat auf einer Bergstraße",
+ "The satellite map upright on iPhone, following a mountain road": "Die Satellitenkarte im Hochformat auf dem iPhone auf einer Bergstraße",
  "The dashboard sideways on a boat, in knots": "Das Cockpit im Querformat auf einem Boot, in Knoten",
  "The dashboard upright on a boat, reading 31 knots": "Das Cockpit im Hochformat auf einem Boot bei 31 Knoten",
  "Up in the air": "Hoch in der Luft",
@@ -184,5 +184,6 @@
  "Trips are left out of phone backups, because they show where you’ve been. Deleting the app deletes them too.": "Fahrten werden nicht in Handy-Backups aufgenommen, weil sie zeigen, wo du warst. Wenn du die App löschst, sind auch sie weg.",
  "Speed saves your trips on your phone: the route, speed, height and times, and any name you give them. They stay there until you delete them or the app. They’re left out of phone backups, and Speed never sends them anywhere. Your choice of units, colours and map style is saved on your phone too.": "Speed speichert deine Fahrten auf deinem Handy: Strecke, Tempo, Höhe, Zeiten und den Namen, den du ihnen gibst. Sie bleiben dort, bis du sie oder die App löschst. Sie werden nicht in Handy-Backups aufgenommen, und Speed sendet sie nirgendwohin. Auch deine Wahl von Einheit, Farben und Kartenstil wird auf deinem Handy gespeichert.",
  "Opening a saved trip shows a map too, so it works the same way.": "Auch eine gespeicherte Fahrt zeigt eine Karte, dort gilt also dasselbe.",
- "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Wenn du nichts senden möchtest, öffne weder die Karte noch eine gespeicherte Fahrt. Alles andere funktioniert trotzdem."
+ "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Wenn du nichts senden möchtest, öffne weder die Karte noch eine gespeicherte Fahrt. Alles andere funktioniert trotzdem.",
+ "Upright pictures here are from an iPhone, sideways ones from an Android phone.": "Die Bilder im Hochformat stammen hier von einem iPhone, die im Querformat von einem Android-Handy."
 }

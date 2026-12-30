@@ -80,7 +80,7 @@
  "The map sideways, with a train journey coloured by speed": "La mappa in orizzontale, con un viaggio in treno colorato in base alla velocità",
  "The dashboard upright on the train, reading 138 mph": "Il cruscotto in verticale in treno, a 138 mph",
  "The contour map sideways, with a route through mountain hairpins": "La mappa con curve di livello in orizzontale, con un percorso tra i tornanti",
- "The contour map upright, following a mountain road": "La mappa con curve di livello in verticale, su una strada di montagna",
+ "The satellite map upright on iPhone, following a mountain road": "La mappa satellitare in verticale su iPhone, lungo una strada di montagna",
  "The dashboard sideways on a boat, in knots": "Il cruscotto in orizzontale su una barca, in nodi",
  "The dashboard upright on a boat, reading 31 knots": "Il cruscotto in verticale su una barca, a 31 nodi",
  "Up in the air": "Tra le nuvole",
@@ -184,5 +184,6 @@
  "Trips are left out of phone backups, because they show where you’ve been. Deleting the app deletes them too.": "I viaggi non finiscono nei backup del telefono, perché mostrano dove sei stato. Eliminando l’app si eliminano anche loro.",
  "Speed saves your trips on your phone: the route, speed, height and times, and any name you give them. They stay there until you delete them or the app. They’re left out of phone backups, and Speed never sends them anywhere. Your choice of units, colours and map style is saved on your phone too.": "Speed salva i tuoi viaggi sul tuo telefono: percorso, velocità, altitudine, orari e il nome che gli dai. Restano lì finché non elimini i viaggi o l’app. Non finiscono nei backup del telefono, e Speed non li invia mai da nessuna parte. Anche le tue scelte di unità, colori e stile della mappa sono salvate sul tuo telefono.",
  "Opening a saved trip shows a map too, so it works the same way.": "Anche aprendo un viaggio salvato si vede una mappa, quindi vale lo stesso.",
- "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Se preferisci non inviare nulla, non aprire la mappa né un viaggio salvato. Tutto il resto funziona comunque."
+ "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Se preferisci non inviare nulla, non aprire la mappa né un viaggio salvato. Tutto il resto funziona comunque.",
+ "Upright pictures here are from an iPhone, sideways ones from an Android phone.": "Qui le immagini verticali sono di un iPhone, quelle orizzontali di un telefono Android."
 }

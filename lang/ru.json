@@ -80,7 +80,7 @@
  "The map sideways, with a train journey coloured by speed": "Карта в горизонтальном положении с поездкой на поезде, раскрашенной по скорости",
  "The dashboard upright on the train, reading 138 mph": "Панель в вертикальном положении в поезде, 138 mph",
  "The contour map sideways, with a route through mountain hairpins": "Карта с горизонталями в горизонтальном положении, маршрут по горному серпантину",
- "The contour map upright, following a mountain road": "Карта с горизонталями в вертикальном положении на горной дороге",
+ "The satellite map upright on iPhone, following a mountain road": "Спутниковая карта в вертикальном положении на iPhone, вдоль горной дороги",
  "The dashboard sideways on a boat, in knots": "Панель в горизонтальном положении на лодке, в узлах",
  "The dashboard upright on a boat, reading 31 knots": "Панель в вертикальном положении на лодке, 31 узел",
  "Up in the air": "В воздухе",
@@ -184,5 +184,6 @@
  "Trips are left out of phone backups, because they show where you’ve been. Deleting the app deletes them too.": "Поездки не попадают в резервные копии телефона, потому что по ним видно, где вы были. При удалении приложения они тоже удаляются.",
  "Speed saves your trips on your phone: the route, speed, height and times, and any name you give them. They stay there until you delete them or the app. They’re left out of phone backups, and Speed never sends them anywhere. Your choice of units, colours and map style is saved on your phone too.": "Speed сохраняет поездки в вашем телефоне: маршрут, скорость, высоту, время и название, которое вы им дадите. Они остаются там, пока вы не удалите их или приложение. Они не попадают в резервные копии телефона, и Speed никуда их не отправляет. Выбранные единицы, цвета и вид карты тоже хранятся в вашем телефоне.",
  "Opening a saved trip shows a map too, so it works the same way.": "При открытии сохранённой поездки тоже показывается карта, и всё работает так же.",
- "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Если вы не хотите ничего отправлять, не открывайте карту и сохранённые поездки. Всё остальное будет работать."
+ "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Если вы не хотите ничего отправлять, не открывайте карту и сохранённые поездки. Всё остальное будет работать.",
+ "Upright pictures here are from an iPhone, sideways ones from an Android phone.": "Здесь вертикальные снимки сделаны на iPhone, а горизонтальные — на телефоне с Android."
 }

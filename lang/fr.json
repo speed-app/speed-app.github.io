@@ -80,7 +80,7 @@
  "The map sideways, with a train journey coloured by speed": "La carte à l’horizontale, avec un trajet en train coloré selon la vitesse",
  "The dashboard upright on the train, reading 138 mph": "Le tableau de bord à la verticale dans le train, à 138 mph",
  "The contour map sideways, with a route through mountain hairpins": "La carte en courbes de niveau à l’horizontale, avec un trajet dans des lacets de montagne",
- "The contour map upright, following a mountain road": "La carte en courbes de niveau à la verticale, sur une route de montagne",
+ "The satellite map upright on iPhone, following a mountain road": "La carte satellite en mode portrait sur iPhone, le long d’une route de montagne",
  "The dashboard sideways on a boat, in knots": "Le tableau de bord à l’horizontale sur un bateau, en nœuds",
  "The dashboard upright on a boat, reading 31 knots": "Le tableau de bord à la verticale sur un bateau, à 31 nœuds",
  "Up in the air": "Dans les airs",
@@ -184,5 +184,6 @@
  "Trips are left out of phone backups, because they show where you’ve been. Deleting the app deletes them too.": "Les trajets ne sont pas inclus dans les sauvegardes du téléphone, car ils montrent où vous êtes allé. Supprimer l’app les supprime aussi.",
  "Speed saves your trips on your phone: the route, speed, height and times, and any name you give them. They stay there until you delete them or the app. They’re left out of phone backups, and Speed never sends them anywhere. Your choice of units, colours and map style is saved on your phone too.": "Speed enregistre vos trajets sur votre téléphone : le parcours, la vitesse, l’altitude, les heures et le nom que vous leur donnez. Ils y restent jusqu’à ce que vous les supprimiez, ou que vous supprimiez l’app. Ils ne sont pas inclus dans les sauvegardes du téléphone, et Speed ne les envoie jamais nulle part. Vos choix d’unité, de couleurs et de style de carte sont aussi enregistrés sur votre téléphone.",
  "Opening a saved trip shows a map too, so it works the same way.": "Ouvrir un trajet enregistré affiche aussi une carte : cela fonctionne donc de la même façon.",
- "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Si vous préférez ne rien envoyer, n’ouvrez ni la carte ni un trajet enregistré. Tout le reste fonctionne."
+ "If you’d rather send nothing, don’t open the map or a saved trip. Everything else still works.": "Si vous préférez ne rien envoyer, n’ouvrez ni la carte ni un trajet enregistré. Tout le reste fonctionne.",
+ "Upright pictures here are from an iPhone, sideways ones from an Android phone.": "Ici, les images verticales viennent d’un iPhone, les horizontales d’un téléphone Android."
 }
