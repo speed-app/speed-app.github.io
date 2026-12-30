@@ -191,5 +191,7 @@
  "Upright pictures here are from an iPhone, sideways ones from an Android phone.": "Qui le immagini verticali sono di un iPhone, quelle orizzontali di un telefono Android.",
  "<strong>Stop saving:</strong> open Settings and set Save trips to Off. The dashboard and your route on the map still work, but new trips aren’t saved. Trips you’ve already saved stay. Changing this ends the current trip.": "<strong>Non salvare più:</strong> apri Settings e imposta Save trips su Off. Il cruscotto e il tuo percorso sulla mappa continuano a funzionare, ma i nuovi viaggi non vengono salvati. Quelli già salvati restano. Cambiando questa impostazione termina il viaggio in corso.",
  "<strong>Weak GPS:</strong> readings are arriving, but they’re rough. If you’re moving you still see your speed, though it could be further out than usual. Otherwise you see two dashes, because the phone can’t be sure you’ve stopped.": "<strong>Weak GPS:</strong> le misure arrivano, ma sono imprecise. Se ti muovi vedi comunque la tua velocità, che però può sbagliare più del solito. Altrimenti vedi due trattini, perché il telefono non può essere sicuro che tu sia fermo.",
- "<strong>Finding GPS:</strong> no readings are arriving, so there’s no speed to show.": "<strong>Finding GPS:</strong> non arrivano misure, quindi non c’è una velocità da mostrare."
+ "<strong>Finding GPS:</strong> no readings are arriving, so there’s no speed to show.": "<strong>Finding GPS:</strong> non arrivano misure, quindi non c’è una velocità da mostrare.",
+ "The Save trips switch in Settings, turned off": "L’opzione Save trips in Settings, disattivata",
+ "The dashboard on iPhone at 44 mph, with Weak GPS beside the unit": "Il cruscotto su iPhone a 44 mph, con Weak GPS accanto all’unità"
 }
