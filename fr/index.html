@@ -137,7 +137,7 @@
         <source media="(max-width: 50em)" srcset="../img/pass-dash-tall-640.webp 640w, ../img/pass-dash-tall-1080.webp 1080w" sizes="86vw" width="1080" height="2400">
         <img src="../img/pass-dash-2000.webp" srcset="../img/pass-dash-760.webp 760w, ../img/pass-dash-1200.webp 1200w, ../img/pass-dash-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" loading="lazy" alt="Le tableau de bord, avec chaque élément numéroté">
       </picture>
-      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:61.04%;--y:31.02%;--tx:42.13%;--ty:25.42%">3</b><b style="--x:71.75%;--y:35.65%;--tx:90%;--ty:25%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:37.29%;--y:8.98%;--tx:33%;--ty:9%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:74.38%;--y:9.63%;--tx:92.59%;--ty:6.88%">13</b></div>
+      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:64%;--y:26.2%;--tx:73.8%;--ty:22.5%">3</b><b style="--x:59.8%;--y:4.9%;--tx:30%;--ty:20%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:73.8%;--y:14.2%;--tx:15%;--ty:5.6%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:84.3%;--y:17.6%;--tx:77.8%;--ty:5.9%">13</b><b style="--x:39.6%;--y:4.4%;--tx:42%;--ty:5.9%">14</b></div>
     </div>
     <ol class="legend">
       <li><strong>Vitesse actuelle</strong> <span>Le grand chiffre est toujours une vraie mesure GPS. Si le téléphone ne connaît pas votre vitesse, il affiche deux tirets, pas une estimation.</span></li>
@@ -153,7 +153,35 @@
       <li><strong>Direction</strong> <span>Le sens de votre déplacement, en degrés, avec une boussole qui défile derrière.</span></li>
       <li><strong>Le trajet</strong> <span>Distance, temps en mouvement et temps à l’arrêt.</span></li>
       <li><strong>Unités</strong> <span>mph, km/h ou nœuds d’un seul geste. La distance et l’altitude suivent.</span></li>
+      <li><strong>End trip : terminer le trajet</strong> <span>Enregistre le trajet et commence le suivant.</span></li>
     </ol>
+  </section>
+
+  <section class="band wrap" id="colours">
+    <h2 class="display">Choisissez vos couleurs</h2>
+    <p class="lead">Quatre thèmes changent les instruments et le trajet sur la carte. Le rouge indique un ralentissement dans tous.</p>
+    <ul class="themes">
+      <li>
+        <div class="phone tall"><img src="../img/pass-dash-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Le tableau de bord dans le thème Mint"></div>
+        <h3 class="notranslate" translate="no">Mint</h3>
+        <p>Menthe, avec du jaune pour les records</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/race-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Le tableau de bord dans le thème Race"></div>
+        <h3 class="notranslate" translate="no">Race</h3>
+        <p>Vert, avec du violet pour les records</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/amber-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Le tableau de bord dans le thème Amber"></div>
+        <h3 class="notranslate" translate="no">Amber</h3>
+        <p>Ambre, avec du bleu pour les records</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/ice-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Le tableau de bord dans le thème Ice"></div>
+        <h3 class="notranslate" translate="no">Ice</h3>
+        <p>Bleu, avec du jaune pour les records</p>
+      </li>
+    </ul>
   </section>
 
   <section class="band wrap" id="map">
@@ -178,6 +206,24 @@
       <li><strong>Zoom</strong> <span>Utilisez les boutons ou pincez la carte.</span></li>
       <li><strong>Trajet entier</strong> <span>Affiche tout le trajet à l’écran. Touchez à nouveau pour que la carte vous suive.</span></li>
     </ol>
+  </section>
+
+  <section class="band wrap" id="trips">
+    <h2 class="display">Chaque trajet, enregistré</h2>
+    <p class="lead">Les trajets s’enregistrent tout seuls en route. Ouvrez-en un pour voir où vous êtes passé, à quelle vitesse et jusqu’à quelle hauteur.</p>
+    <div class="shots">
+      <div class="phone"><img src="../img/trip-2000.webp" srcset="../img/trip-760.webp 760w, ../img/trip-1200.webp 1200w, ../img/trip-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Un trajet enregistré à l’horizontale, avec sa carte, ses graphiques et ses chiffres"></div>
+      <div class="phone tall"><img src="../img/trips-tall-1080.webp" srcset="../img/trips-tall-640.webp 640w, ../img/trips-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Les trajets enregistrés à la verticale, en vignettes avec noms, dates et vitesses maximales"></div>
+    </div>
+    <ul class="points">
+      <li><strong>Donnez-lui un nom</strong> <span>Nommez un trajet à la fin, ou quand vous voulez. Sans nom, il porte sa date.</span></li>
+      <li><strong>Parcourez-le</strong> <span>Glissez le long du graphique : la flèche suit sur la carte, avec votre vitesse, l’altitude et l’heure à cet endroit.</span></li>
+      <li><strong>Gardez-le ou supprimez-le</strong> <span>Les trajets restent sur votre téléphone jusqu’à ce que vous les supprimiez, un par un ou plusieurs à la fois.</span></li>
+    </ul>
+    <div class="flip"><div class="shots">
+      <div class="phone"><img src="../img/trips-2000.webp" srcset="../img/trips-760.webp 760w, ../img/trips-1200.webp 1200w, ../img/trips-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Les trajets enregistrés à l’horizontale"></div>
+      <div class="phone tall"><img src="../img/trip-tall-1080.webp" srcset="../img/trip-tall-640.webp 640w, ../img/trip-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Un trajet enregistré à la verticale, avec une route de montagne sur la carte"></div>
+    </div></div>
   </section>
 
   <section class="band wrap split" id="private">

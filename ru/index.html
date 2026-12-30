@@ -137,7 +137,7 @@
         <source media="(max-width: 50em)" srcset="../img/pass-dash-tall-640.webp 640w, ../img/pass-dash-tall-1080.webp 1080w" sizes="86vw" width="1080" height="2400">
         <img src="../img/pass-dash-2000.webp" srcset="../img/pass-dash-760.webp 760w, ../img/pass-dash-1200.webp 1200w, ../img/pass-dash-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" loading="lazy" alt="Панель, на которой пронумерованы все части">
       </picture>
-      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:61.04%;--y:31.02%;--tx:42.13%;--ty:25.42%">3</b><b style="--x:71.75%;--y:35.65%;--tx:90%;--ty:25%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:37.29%;--y:8.98%;--tx:33%;--ty:9%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:74.38%;--y:9.63%;--tx:92.59%;--ty:6.88%">13</b></div>
+      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:64%;--y:26.2%;--tx:73.8%;--ty:22.5%">3</b><b style="--x:59.8%;--y:4.9%;--tx:30%;--ty:20%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:73.8%;--y:14.2%;--tx:15%;--ty:5.6%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:84.3%;--y:17.6%;--tx:77.8%;--ty:5.9%">13</b><b style="--x:39.6%;--y:4.4%;--tx:42%;--ty:5.9%">14</b></div>
     </div>
     <ol class="legend">
       <li><strong>Текущая скорость</strong> <span>Крупная цифра всегда настоящее измерение GPS. Если телефон не знает скорость, он показывает два прочерка, а не догадку.</span></li>
@@ -153,7 +153,35 @@
       <li><strong>Направление</strong> <span>Куда вы движетесь, в градусах, на фоне скользящей шкалы компаса.</span></li>
       <li><strong>Поездка</strong> <span>Расстояние, время в движении и время стоянки.</span></li>
       <li><strong>Единицы</strong> <span>mph, km/h или узлы одним касанием. Расстояние и высота меняются вместе с ними.</span></li>
+      <li><strong>End trip: завершить поездку</strong> <span>Сохраняет поездку и начинает следующую.</span></li>
     </ol>
+  </section>
+
+  <section class="band wrap" id="colours">
+    <h2 class="display">Выберите свои цвета</h2>
+    <p class="lead">Четыре темы меняют приборы и маршрут на карте. Красный во всех означает замедление.</p>
+    <ul class="themes">
+      <li>
+        <div class="phone tall"><img src="../img/pass-dash-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Панель в теме Mint"></div>
+        <h3 class="notranslate" translate="no">Mint</h3>
+        <p>Мятный, рекорды жёлтые</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/race-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Панель в теме Race"></div>
+        <h3 class="notranslate" translate="no">Race</h3>
+        <p>Зелёный, рекорды фиолетовые</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/amber-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Панель в теме Amber"></div>
+        <h3 class="notranslate" translate="no">Amber</h3>
+        <p>Янтарный, рекорды голубые</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/ice-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="Панель в теме Ice"></div>
+        <h3 class="notranslate" translate="no">Ice</h3>
+        <p>Голубой, рекорды жёлтые</p>
+      </li>
+    </ul>
   </section>
 
   <section class="band wrap" id="map">
@@ -178,6 +206,24 @@
       <li><strong>Масштаб</strong> <span>Используйте кнопки или разведите пальцы на карте.</span></li>
       <li><strong>Вся поездка</strong> <span>Показывает весь маршрут на экране. Коснитесь ещё раз, чтобы карта снова следовала за вами.</span></li>
     </ol>
+  </section>
+
+  <section class="band wrap" id="trips">
+    <h2 class="display">Каждая поездка сохраняется</h2>
+    <p class="lead">Поездки сохраняются сами по ходу движения. Откройте любую и посмотрите, где вы были, с какой скоростью ехали и как высоко поднялись.</p>
+    <div class="shots">
+      <div class="phone"><img src="../img/trip-2000.webp" srcset="../img/trip-760.webp 760w, ../img/trip-1200.webp 1200w, ../img/trip-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Сохранённая поездка в горизонтальном положении: карта, графики и цифры"></div>
+      <div class="phone tall"><img src="../img/trips-tall-1080.webp" srcset="../img/trips-tall-640.webp 640w, ../img/trips-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Сохранённые поездки в вертикальном положении: плитки с названиями, датами и максимальной скоростью"></div>
+    </div>
+    <ul class="points">
+      <li><strong>Дайте название</strong> <span>Назовите поездку в конце или когда захотите. Без названия она обозначается датой.</span></li>
+      <li><strong>Пройдите её заново</strong> <span>Ведите пальцем по графику, и стрелка пойдёт по карте, показывая скорость, высоту и время в этой точке.</span></li>
+      <li><strong>Оставьте или удалите</strong> <span>Поездки остаются в телефоне, пока вы их не удалите, по одной или сразу несколько.</span></li>
+    </ul>
+    <div class="flip"><div class="shots">
+      <div class="phone"><img src="../img/trips-2000.webp" srcset="../img/trips-760.webp 760w, ../img/trips-1200.webp 1200w, ../img/trips-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Сохранённые поездки в горизонтальном положении"></div>
+      <div class="phone tall"><img src="../img/trip-tall-1080.webp" srcset="../img/trip-tall-640.webp 640w, ../img/trip-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Сохранённая поездка в вертикальном положении: горный маршрут на карте"></div>
+    </div></div>
   </section>
 
   <section class="band wrap split" id="private">

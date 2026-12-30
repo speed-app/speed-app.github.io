@@ -137,7 +137,7 @@
         <source media="(max-width: 50em)" srcset="../img/pass-dash-tall-640.webp 640w, ../img/pass-dash-tall-1080.webp 1080w" sizes="86vw" width="1080" height="2400">
         <img src="../img/pass-dash-2000.webp" srcset="../img/pass-dash-760.webp 760w, ../img/pass-dash-1200.webp 1200w, ../img/pass-dash-2000.webp 2000w" sizes="min(100vw, 1240px)" width="2000" height="900" loading="lazy" alt="El panel, con cada parte numerada">
       </picture>
-      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:61.04%;--y:31.02%;--tx:42.13%;--ty:25.42%">3</b><b style="--x:71.75%;--y:35.65%;--tx:90%;--ty:25%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:37.29%;--y:8.98%;--tx:33%;--ty:9%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:74.38%;--y:9.63%;--tx:92.59%;--ty:6.88%">13</b></div>
+      <div class="pins" aria-hidden="true"><b style="--x:37.71%;--y:36.57%;--tx:26%;--ty:43.2%">1</b><b style="--x:57.71%;--y:64.07%;--tx:67.13%;--ty:45.75%">2</b><b style="--x:64%;--y:26.2%;--tx:73.8%;--ty:22.5%">3</b><b style="--x:59.8%;--y:4.9%;--tx:30%;--ty:20%">4</b><b style="--x:39.38%;--y:75.93%;--tx:25.46%;--ty:50.67%">5</b><b style="--x:57.92%;--y:74.63%;--tx:67.59%;--ty:50.21%">6</b><b style="--x:73.8%;--y:14.2%;--tx:15%;--ty:5.6%">7</b><b style="--x:26.67%;--y:26.85%;--tx:46.76%;--ty:60.00%">8</b><b style="--x:79.67%;--y:22.41%;--tx:74.07%;--ty:57.08%">9</b><b style="--x:70.42%;--y:64.81%;--tx:51.85%;--ty:75.00%">10</b><b style="--x:56.04%;--y:91.20%;--tx:64.5%;--ty:17%">11</b><b style="--x:18.33%;--y:75.19%;--tx:22.69%;--ty:84.33%">12</b><b style="--x:84.3%;--y:17.6%;--tx:77.8%;--ty:5.9%">13</b><b style="--x:39.6%;--y:4.4%;--tx:42%;--ty:5.9%">14</b></div>
     </div>
     <ol class="legend">
       <li><strong>Velocidad actual</strong> <span>El número grande siempre es una lectura GPS real. Si el móvil no sabe tu velocidad, muestra dos guiones, no una suposición.</span></li>
@@ -153,7 +153,35 @@
       <li><strong>Dirección</strong> <span>Hacia dónde vas, en grados, con una brújula que se desliza detrás.</span></li>
       <li><strong>El viaje</strong> <span>Distancia, tiempo en movimiento y tiempo parado.</span></li>
       <li><strong>Unidades</strong> <span>mph, km/h o nudos con un toque. La distancia y la altura cambian a la vez.</span></li>
+      <li><strong>End trip: terminar el viaje</strong> <span>Guarda el viaje y empieza el siguiente.</span></li>
     </ol>
+  </section>
+
+  <section class="band wrap" id="colours">
+    <h2 class="display">Elige tus colores</h2>
+    <p class="lead">Cuatro temas cambian los instrumentos y la ruta del mapa. En todos, el rojo significa que vas frenando.</p>
+    <ul class="themes">
+      <li>
+        <div class="phone tall"><img src="../img/pass-dash-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="El panel con el tema Mint"></div>
+        <h3 class="notranslate" translate="no">Mint</h3>
+        <p>Menta, con amarillo para los récords</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/race-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="El panel con el tema Race"></div>
+        <h3 class="notranslate" translate="no">Race</h3>
+        <p>Verde, con morado para los récords</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/amber-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="El panel con el tema Amber"></div>
+        <h3 class="notranslate" translate="no">Amber</h3>
+        <p>Ámbar, con azul para los récords</p>
+      </li>
+      <li>
+        <div class="phone tall"><img src="../img/ice-tall-640.webp" sizes="(max-width: 50em) 45vw, 300px" width="640" height="1422" loading="lazy" alt="El panel con el tema Ice"></div>
+        <h3 class="notranslate" translate="no">Ice</h3>
+        <p>Azul, con amarillo para los récords</p>
+      </li>
+    </ul>
   </section>
 
   <section class="band wrap" id="map">
@@ -178,6 +206,24 @@
       <li><strong>Zoom</strong> <span>Usa los botones o pellizca el mapa.</span></li>
       <li><strong>Viaje completo</strong> <span>Muestra toda la ruta en la pantalla. Toca otra vez para que el mapa vuelva a seguirte.</span></li>
     </ol>
+  </section>
+
+  <section class="band wrap" id="trips">
+    <h2 class="display">Cada viaje, guardado</h2>
+    <p class="lead">Los viajes se guardan solos sobre la marcha. Abre uno para ver por dónde fuiste, a qué velocidad y cuánto subiste.</p>
+    <div class="shots">
+      <div class="phone"><img src="../img/trip-2000.webp" srcset="../img/trip-760.webp 760w, ../img/trip-1200.webp 1200w, ../img/trip-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Un viaje guardado en horizontal, con su mapa, gráficas y cifras"></div>
+      <div class="phone tall"><img src="../img/trips-tall-1080.webp" srcset="../img/trips-tall-640.webp 640w, ../img/trips-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Los viajes guardados en vertical, en mosaico con nombres, fechas y velocidades máximas"></div>
+    </div>
+    <ul class="points">
+      <li><strong>Ponle nombre</strong> <span>Ponle nombre a un viaje al terminarlo, o cuando quieras. Sin nombre, aparece con su fecha.</span></li>
+      <li><strong>Recórrelo</strong> <span>Desliza el dedo por la gráfica y la flecha te sigue en el mapa, con la velocidad, la altitud y la hora en ese punto.</span></li>
+      <li><strong>Guárdalo o bórralo</strong> <span>Los viajes se quedan en tu móvil hasta que los borres, de uno en uno o varios a la vez.</span></li>
+    </ul>
+    <div class="flip"><div class="shots">
+      <div class="phone"><img src="../img/trips-2000.webp" srcset="../img/trips-760.webp 760w, ../img/trips-1200.webp 1200w, ../img/trips-2000.webp 2000w" sizes="(max-width: 50em) 100vw, 880px" width="2000" height="900" loading="lazy" alt="Los viajes guardados en horizontal"></div>
+      <div class="phone tall"><img src="../img/trip-tall-1080.webp" srcset="../img/trip-tall-640.webp 640w, ../img/trip-tall-1080.webp 1080w" sizes="(max-width: 50em) 60vw, 330px" width="1080" height="2400" loading="lazy" alt="Un viaje guardado en vertical, con una ruta de montaña en el mapa"></div>
+    </div></div>
   </section>
 
   <section class="band wrap split" id="private">

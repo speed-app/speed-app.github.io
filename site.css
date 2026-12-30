@@ -131,6 +131,18 @@ h1, h2, h3 { font-weight: 700; margin: 0; text-wrap: balance; }
   .legend li { padding-bottom: 22px; }
 }
 
+/* Colour themes */
+.themes { list-style: none; margin: clamp(28px, 4vw, 48px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(16px, 2.6vw, 36px); }
+.themes h3 { font-size: 1.375rem; margin-top: 18px; }
+.themes p { margin: 2px 0 0; color: var(--soft); text-wrap: balance; }
+@media (max-width: 50em) { .themes { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; } }
+
+/* Saved trips */
+.points { list-style: none; margin: clamp(32px, 4vw, 56px) 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px clamp(28px, 4vw, 56px); }
+.points strong { display: block; font-size: 1.25rem; }
+.points span { display: block; margin-top: 4px; color: var(--soft); }
+@media (max-width: 50em) { .points { grid-template-columns: minmax(0, 1fr); } }
+
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px clamp(32px, 6vw, 96px); }
 .split .lead:first-child { margin-top: 6px; }
 .split + .split { padding-top: clamp(64px, 8vw, 112px); }

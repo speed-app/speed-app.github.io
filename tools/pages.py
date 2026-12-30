@@ -7,7 +7,7 @@ import re
 
 PAGES = ['index.html', 'support.html', 'privacy.html']
 # The same in every language.
-KEEP = {'Speed', 'iPhone', 'Android', 'mph', 'km/h', '© 2026 David Haygarth'}
+KEEP = {'Speed', 'Mint', 'Race', 'Amber', 'Ice', 'iPhone', 'Android', 'mph', 'km/h', '© 2026 David Haygarth'}
 ATTRS = re.compile(r'((?:alt|aria-label)=")([^"]+)(")')
 META = re.compile(r'(<meta (?:name="description"|property="og:(?:title|description)") content=")([^"]+)(")')
 INLINE = r'(?:a|strong|em|b|small|span|br|code)'
