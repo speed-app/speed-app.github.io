@@ -80,6 +80,8 @@ h1, h2, h3 { font-weight: 700; margin: 0; text-wrap: balance; }
 .phone { border: 1px solid #3a3f49; border-radius: clamp(16px, 3.4vw, 44px); overflow: hidden; background: var(--bg); }
 .phone img { width: 100%; }
 .phone.tall { border-radius: clamp(20px, 3vw, 40px); }
+/* Part of a screen, in the manual */
+.phone.part { width: min(100%, 360px); margin-block: 22px; border-radius: 20px; }
 
 /* Hero */
 .hero { padding-top: clamp(28px, 4vw, 52px); }

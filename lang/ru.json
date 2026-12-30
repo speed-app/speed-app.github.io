@@ -188,5 +188,7 @@
  "Upright pictures here are from an iPhone, sideways ones from an Android phone.": "Здесь вертикальные снимки сделаны на iPhone, а горизонтальные — на телефоне с Android.",
  "<strong>Stop saving:</strong> open Settings and set Save trips to Off. The dashboard and your route on the map still work, but new trips aren’t saved. Trips you’ve already saved stay. Changing this ends the current trip.": "<strong>Не сохранять:</strong> откройте Settings и переключите Save trips на Off. Панель и маршрут на карте продолжают работать, но новые поездки не сохраняются. Уже сохранённые остаются. При изменении этой настройки текущая поездка завершается.",
  "<strong>Weak GPS:</strong> readings are arriving, but they’re rough. If you’re moving you still see your speed, though it could be further out than usual. Otherwise you see two dashes, because the phone can’t be sure you’ve stopped.": "<strong>Weak GPS:</strong> измерения поступают, но они неточные. Если вы движетесь, скорость по-прежнему видна, но может отличаться сильнее обычного. Иначе вы видите два прочерка: телефон не может быть уверен, что вы остановились.",
- "<strong>Finding GPS:</strong> no readings are arriving, so there’s no speed to show.": "<strong>Finding GPS:</strong> измерения не поступают, поэтому показать скорость нельзя."
+ "<strong>Finding GPS:</strong> no readings are arriving, so there’s no speed to show.": "<strong>Finding GPS:</strong> измерения не поступают, поэтому показать скорость нельзя.",
+ "The Save trips switch in Settings, turned off": "Переключатель Save trips в Settings, выключен",
+ "The dashboard on iPhone at 44 mph, with Weak GPS beside the unit": "Панель на iPhone при 44 mph, рядом с единицами надпись Weak GPS"
 }
