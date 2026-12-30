@@ -88,6 +88,8 @@ h1, h2, h3 { font-weight: 700; margin: 0; text-wrap: balance; }
 .hero-copy p { margin: 0 0 14px; color: var(--soft); text-wrap: pretty; }
 .hero-copy .tagline { color: var(--text); font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 700; line-height: 1.15; }
 .hero-copy .soon { color: var(--live); font-weight: 650; margin-bottom: 0; }
+.hero-map { display: grid; grid-template-columns: 1.25fr 1fr; align-items: end; gap: 16px clamp(32px, 5vw, 80px); margin: clamp(56px, 7vw, 104px) 0 clamp(28px, 4vw, 48px); }
+.hero-map .lead { margin: 0; }
 
 /* Journeys: each led by its speed, set as the app sets it */
 .journey { padding-top: var(--gap); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px clamp(28px, 5vw, 80px); align-items: center; }
@@ -99,7 +101,7 @@ h1, h2, h3 { font-weight: 700; margin: 0; text-wrap: balance; }
 .which { margin-block: clamp(20px, 3vw, 36px) 0; color: var(--muted); }
 
 @media (max-width: 50em) {
-  .hero-top, .journey { grid-template-columns: minmax(0, 1fr); }
+  .hero-top, .hero-map, .journey { grid-template-columns: minmax(0, 1fr); }
   .shots, .flip .shots { grid-template-columns: minmax(0, 1fr); }
   .shots .phone:not(.tall), .hero .phone { margin-inline: calc(var(--gutter) * -1); border-width: 1px 0; border-radius: 0; }
   .shots .tall, .flip .shots .tall { order: 1; width: min(62vw, 300px); justify-self: center; }
