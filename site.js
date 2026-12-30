@@ -9,6 +9,9 @@ addEventListener('DOMContentLoaded', () => {
   };
   button.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
   menu.addEventListener('click', (e) => e.target.closest('a') && setOpen(false));
+  addEventListener('click', (e) => {
+    if (!e.target.closest('.menu, .menu-button')) setOpen(false);
+  });
   addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && menu.classList.contains('open')) {
       setOpen(false);
@@ -52,7 +55,10 @@ function contents(toc) {
   const mark = () => {
     let at = sections.findLastIndex((s) => s.getBoundingClientRect().top < innerHeight * 0.3);
     if (innerHeight + scrollY >= document.body.scrollHeight - 4) at = sections.length - 1;
-    links.forEach((a, i) => a.classList.toggle('here', i === Math.max(0, at)));
+    links.forEach((a, i) => {
+      if (i === Math.max(0, at)) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
   };
   addEventListener('scroll', mark, { passive: true });
   mark();
