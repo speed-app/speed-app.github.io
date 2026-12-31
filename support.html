@@ -67,6 +67,7 @@
       <summary>Contents</summary>
       <ul>
         <li><a href="#start">Getting started</a></li>
+        <li><a href="#recording">Recording a trip</a></li>
         <li><a href="#dashboard">The dashboard</a></li>
         <li><a href="#gforce">G-force</a></li>
         <li><a href="#map">The map</a></li>
@@ -84,9 +85,21 @@
         <li>Open Speed and allow it to use your location. Choose the precise option, because speed can’t be measured without it.</li>
         <li>Put the phone where it can see the sky, such as in a mount on the windscreen or by a window.</li>
         <li>Wait a moment for the first reading. Until then, it says Finding GPS.</li>
+        <li>Press Start to record your trip. When you arrive, press Stop.</li>
       </ol>
-      <p>The trip starts by itself when you move, and records while Speed is open. The screen stays on for as long as it is.</p>
+      <p>The screen stays on while Speed is open. You can lock the phone once it’s recording.</p>
       <p class="note">Set everything up before you move off. Don’t use the phone while you’re driving or riding.</p>
+    </section>
+    <section id="recording">
+      <h2>Recording a trip</h2>
+      <p>Press Start on the dashboard to record a trip, and Stop to end it. Before you press Start, the dashboard still shows your speed, direction and height, but nothing is saved.</p>
+      <ul>
+        <li><strong>With the phone locked:</strong> lock the phone or open another app, and Speed keeps recording until you press Stop. iPhone shows its location symbol. Android shows a notification, and asks to allow it the first time. Recording works either way.</li>
+        <li><strong>Auto pause:</strong> after about three seconds standing still, it says Auto-paused. It carries on when you move. It’s on to begin with, and you can turn it off in Settings.</li>
+        <li><strong>Auto start:</strong> turn it on in Settings, and recording starts a few seconds after you set off. Open Speed first. If you then lock the phone, it watches for up to 15 minutes. You still press Stop yourself.</li>
+      </ul>
+      <div class="phone part"><img src="img/auto-settings-iphone.webp" width="1080" height="1126" loading="lazy" alt="Auto start and Auto pause in Settings, both turned on"></div>
+      <p>G-force rests while the phone is locked. GPS stays on until you press Stop, which uses battery, so remember to press it when you arrive.</p>
     </section>
     <section id="dashboard">
       <h2>The dashboard</h2>
@@ -122,15 +135,13 @@
     </section>
     <section id="trips">
       <h2>Saved trips</h2>
-      <p>Speed saves every trip once you’ve moved, unless you turn saving off. It saves as you go, so closing the app doesn’t lose anything.</p>
+      <p>Speed saves the trips you record, once you’ve moved. It saves as you go, so even if the app closes you lose no more than the last few seconds.</p>
       <ul>
-        <li><strong>End a trip:</strong> tap End trip on the dashboard. Closing the app ends it too.</li>
+        <li><strong>End a trip:</strong> press Stop on the dashboard. Closing the app completely ends it too.</li>
         <li><strong>Name it:</strong> tap Name it in the message that appears. You can also tap a trip’s title later, to add a name or change it.</li>
         <li><strong>Look back at it:</strong> tap Trips, then the trip. Slide along the graph to see your speed, height and the time at any point.</li>
         <li><strong>Delete it:</strong> open the trip and tap Delete trip. To delete several, tap Select first. A deleted trip can’t be brought back.</li>
-        <li><strong>Stop saving:</strong> open Settings and set Save trips to Off. The dashboard and your route on the map still work, but new trips aren’t saved. Trips you’ve already saved stay. Changing this ends the current trip.</li>
       </ul>
-      <div class="phone part"><img src="img/save-trips-iphone.webp" width="1080" height="511" loading="lazy" alt="The Save trips switch in Settings, turned off"></div>
       <p>Trips are left out of phone backups, because they show where you’ve been. Deleting the app deletes them too.</p>
     </section>
     <section id="accuracy">
@@ -146,7 +157,6 @@
         <li><strong>Weak GPS:</strong> readings are arriving, but they’re rough. If you’re moving you still see your speed, though it could be further out than usual. Otherwise you see two dashes, because the phone can’t be sure you’ve stopped.</li>
         <li><strong>Finding GPS:</strong> no readings are arriving, so there’s no speed to show.</li>
       </ul>
-      <div class="phone part"><img src="img/weak-gps-iphone.webp" width="1080" height="1173" loading="lazy" alt="The dashboard on iPhone at 44 mph, with Weak GPS beside the unit"></div>
       <p>Both are normal indoors and in tunnels. Move to a clear view of the sky and give it a minute.</p>
       <h3>It says to turn on Precise Location</h3>
       <p>Open the phone’s settings, find Speed, then Location, and turn on the precise option.</p>

@@ -68,6 +68,7 @@
       <summary>Contenido</summary>
       <ul>
         <li><a href="#start">Primeros pasos</a></li>
+        <li><a href="#recording">Grabar un viaje</a></li>
         <li><a href="#dashboard">El panel</a></li>
         <li><a href="#gforce">Fuerza G</a></li>
         <li><a href="#map">El mapa</a></li>
@@ -85,9 +86,21 @@
         <li>Abre Speed y permite que use tu ubicación. Elige la ubicación exacta, porque sin ella no se puede medir la velocidad.</li>
         <li>Pon el móvil donde vea el cielo, por ejemplo en un soporte en el parabrisas o junto a una ventana.</li>
         <li>Espera un momento a la primera lectura. Hasta entonces, pone Finding GPS.</li>
+        <li>Toca Start para grabar tu viaje. Al llegar, toca Stop.</li>
       </ol>
-      <p>El viaje empieza solo cuando te mueves y se graba mientras Speed está abierto. La pantalla sigue encendida todo ese tiempo.</p>
+      <p>La pantalla sigue encendida mientras Speed está abierto. Puedes bloquear el móvil cuando ya esté grabando.</p>
       <p class="note">Déjalo todo listo antes de salir. No uses el móvil mientras conduces.</p>
+    </section>
+    <section id="recording">
+      <h2>Grabar un viaje</h2>
+      <p>Toca Start en el panel para grabar un viaje y Stop para terminarlo. Antes de tocar Start, el panel ya muestra tu velocidad, dirección y altura, pero no se guarda nada.</p>
+      <ul>
+        <li><strong>Con el móvil bloqueado:</strong> bloquea el móvil o abre otra app, y Speed sigue grabando hasta que toques Stop. El iPhone muestra su símbolo de ubicación. Android muestra una notificación y pide permiso la primera vez. La grabación funciona en cualquier caso.</li>
+        <li><strong>Auto pause:</strong> tras unos tres segundos parado, pone Auto-paused. Sigue cuando te mueves. Viene activado, y puedes desactivarlo en Settings.</li>
+        <li><strong>Auto start:</strong> actívalo en Settings, y la grabación empieza unos segundos después de ponerte en marcha. Abre antes Speed. Si luego bloqueas el móvil, espera hasta 15 minutos. Stop lo sigues tocando tú.</li>
+      </ul>
+      <div class="phone part"><img src="../img/auto-settings-iphone.webp" width="1080" height="1126" loading="lazy" alt="Auto start y Auto pause en Settings, ambos activados"></div>
+      <p>La fuerza G descansa mientras el móvil está bloqueado. El GPS sigue activo hasta que tocas Stop, y eso gasta batería, así que acuérdate de tocarlo al llegar.</p>
     </section>
     <section id="dashboard">
       <h2>El panel</h2>
@@ -123,15 +136,13 @@
     </section>
     <section id="trips">
       <h2>Viajes guardados</h2>
-      <p>Speed guarda cada viaje en cuanto te has movido, salvo que desactives el guardado. Guarda sobre la marcha, así que no pierdes nada al cerrar la app.</p>
+      <p>Speed guarda los viajes que grabas, en cuanto te has movido. Guarda sobre la marcha, así que aunque se cierre la app solo pierdes los últimos segundos.</p>
       <ul>
-        <li><strong>Terminar un viaje:</strong> toca End trip en el panel. Cerrar la app también lo termina.</li>
+        <li><strong>Terminar un viaje:</strong> toca Stop en el panel. Cerrar la app del todo también lo termina.</li>
         <li><strong>Ponerle nombre:</strong> toca Name it en el mensaje que aparece. También puedes tocar el título de un viaje más tarde, para añadir o cambiar el nombre.</li>
         <li><strong>Volver a verlo:</strong> toca Trips y luego el viaje. Desliza el dedo por la gráfica para ver la velocidad, la altitud y la hora en cualquier punto.</li>
         <li><strong>Borrarlo:</strong> abre el viaje y toca Delete trip. Para borrar varios, toca antes Select. Un viaje borrado no se puede recuperar.</li>
-        <li><strong>Dejar de guardar:</strong> abre Settings y pon Save trips en Off. El panel y tu ruta en el mapa siguen funcionando, pero los viajes nuevos no se guardan. Los que ya has guardado se quedan. Al cambiarlo termina el viaje actual.</li>
       </ul>
-      <div class="phone part"><img src="../img/save-trips-iphone.webp" width="1080" height="511" loading="lazy" alt="El ajuste Save trips en Settings, desactivado"></div>
       <p>Los viajes no se incluyen en las copias de seguridad del móvil, porque muestran dónde has estado. Al borrar la app, también se borran.</p>
     </section>
     <section id="accuracy">
@@ -147,7 +158,6 @@
         <li><strong>Weak GPS:</strong> llegan lecturas, pero son imprecisas. Si te mueves, sigues viendo tu velocidad, aunque puede desviarse más de lo habitual. Si no, ves dos guiones, porque el móvil no puede estar seguro de que te has parado.</li>
         <li><strong>Finding GPS:</strong> no llegan lecturas, así que no hay velocidad que mostrar.</li>
       </ul>
-      <div class="phone part"><img src="../img/weak-gps-iphone.webp" width="1080" height="1173" loading="lazy" alt="El panel en un iPhone a 44 mph, con Weak GPS junto a la unidad"></div>
       <p>Ambos son normales en interiores y túneles. Ve a un lugar con el cielo a la vista y espera un minuto.</p>
       <h3>Pide activar la ubicación exacta (Precise Location)</h3>
       <p>Abre los ajustes del móvil, busca Speed, luego Ubicación, y activa la ubicación exacta.</p>
