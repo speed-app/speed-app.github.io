@@ -144,8 +144,6 @@
  "<strong>iPhone:</strong> Apple Maps, covered by <a href=\"https://www.apple.com/legal/privacy/\">Apple’s privacy policy</a>.": "<strong>iPhone:</strong> Apple Karten, es gilt die <a href=\"https://www.apple.com/legal/privacy/\">Datenschutzrichtlinie von Apple</a>.",
  "<strong>Android:</strong> <a href=\"https://openfreemap.org/\">OpenFreeMap</a>.": "<strong>Android:</strong> <a href=\"https://openfreemap.org/\">OpenFreeMap</a>.",
  "<strong>Contours, on both:</strong> <a href=\"https://opentopomap.org/about\">OpenTopoMap</a>.": "<strong>Höhenlinien, auf beiden:</strong> <a href=\"https://opentopomap.org/about\">OpenTopoMap</a>.",
- "Children": "Kinder",
- "Speed doesn’t knowingly collect information from anyone, including children.": "Speed sammelt wissentlich keine Daten von irgendjemandem, auch nicht von Kindern.",
  "Changes to this policy": "Änderungen dieser Erklärung",
  "If this policy changes, the new version will be on this page with a new date.": "Ändert sich diese Erklärung, steht die neue Fassung mit neuem Datum auf dieser Seite.",
  "Questions or concerns: <a href=\"mailto:vistas.promo-7e@icloud.com\">vistas.promo-7e@icloud.com</a>.": "Fragen oder Bedenken: <a href=\"mailto:vistas.promo-7e@icloud.com\">vistas.promo-7e@icloud.com</a>.",
@@ -217,5 +215,5 @@
  "An email with the two trips’ figures written out and their files attached": "Eine E-Mail mit den Werten der beiden Fahrten und ihren Dateien im Anhang",
  "<strong>Share it:</strong> open the trip and tap Share trip, then choose an app. To share several, tap Select first, then pick them or tap Select all. Each one goes as a GPX file, with its figures in the message if the app allows it.": "<strong>Teilen:</strong> Öffne die Fahrt, tippe auf Share trip und wähle eine App. Für mehrere tippe zuerst auf Select, dann wähle sie aus oder tippe auf Select all. Jede wird als GPX-Datei geteilt, mit ihren Werten in der Nachricht, wenn die App das zulässt.",
  "If you share a trip, Speed makes a GPX file with its route, speed, height, times and name, and passes it to the app you choose with a short summary. From there, that app’s own privacy policy applies. The developer never receives it.": "Wenn du eine Fahrt teilst, erstellt Speed eine GPX-Datei mit Strecke, Tempo, Höhe, Zeiten und Namen und gibt sie mit einer kurzen Zusammenfassung an die App weiter, die du auswählst. Ab dann gilt die Datenschutzerklärung dieser App. Der Entwickler erhält sie nie.",
- "Last updated 1 January 2027": "Zuletzt aktualisiert am 1. Januar 2027"
+ "Last updated 2 January 2027": "Zuletzt aktualisiert am 2. Januar 2027"
 }
