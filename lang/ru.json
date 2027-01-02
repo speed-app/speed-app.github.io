@@ -144,8 +144,6 @@
  "<strong>iPhone:</strong> Apple Maps, covered by <a href=\"https://www.apple.com/legal/privacy/\">Apple’s privacy policy</a>.": "<strong>iPhone:</strong> Карты Apple, действует <a href=\"https://www.apple.com/legal/privacy/\">политика конфиденциальности Apple</a>.",
  "<strong>Android:</strong> <a href=\"https://openfreemap.org/\">OpenFreeMap</a>.": "<strong>Android:</strong> <a href=\"https://openfreemap.org/\">OpenFreeMap</a>.",
  "<strong>Contours, on both:</strong> <a href=\"https://opentopomap.org/about\">OpenTopoMap</a>.": "<strong>Горизонтали, на обоих:</strong> <a href=\"https://opentopomap.org/about\">OpenTopoMap</a>.",
- "Children": "Дети",
- "Speed doesn’t knowingly collect information from anyone, including children.": "Speed сознательно не собирает информацию ни о ком, включая детей.",
  "Changes to this policy": "Изменения этой политики",
  "If this policy changes, the new version will be on this page with a new date.": "Если политика изменится, новая версия появится на этой странице с новой датой.",
  "Questions or concerns: <a href=\"mailto:vistas.promo-7e@icloud.com\">vistas.promo-7e@icloud.com</a>.": "Вопросы и замечания: <a href=\"mailto:vistas.promo-7e@icloud.com\">vistas.promo-7e@icloud.com</a>.",
@@ -217,5 +215,5 @@
  "An email with the two trips’ figures written out and their files attached": "Письмо с данными двух поездок и прикреплёнными файлами",
  "<strong>Share it:</strong> open the trip and tap Share trip, then choose an app. To share several, tap Select first, then pick them or tap Select all. Each one goes as a GPX file, with its figures in the message if the app allows it.": "<strong>Поделиться:</strong> откройте поездку, коснитесь Share trip и выберите приложение. Чтобы поделиться несколькими, сначала коснитесь Select, затем выберите их или коснитесь Select all. Каждая передаётся файлом GPX, а её данные добавляются в сообщение, если приложение это позволяет.",
  "If you share a trip, Speed makes a GPX file with its route, speed, height, times and name, and passes it to the app you choose with a short summary. From there, that app’s own privacy policy applies. The developer never receives it.": "Если вы делитесь поездкой, Speed создаёт файл GPX с её маршрутом, скоростью, высотой, временем и названием и передаёт его выбранному вами приложению с кратким описанием. Дальше действует политика конфиденциальности этого приложения. Разработчик его никогда не получает.",
- "Last updated 1 January 2027": "Последнее обновление: 1 января 2027 г."
+ "Last updated 2 January 2027": "Последнее обновление: 2 января 2027 г."
 }
